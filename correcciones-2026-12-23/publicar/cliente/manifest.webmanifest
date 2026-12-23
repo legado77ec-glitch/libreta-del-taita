@@ -1,0 +1,39 @@
+{
+  "name": "La Herencia · Libreta del Taita",
+  "short_name": "La Herencia",
+  "description": "Tu libreta de sellos, premios y regalos de La Herencia, Loja.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#5D6E48",
+  "theme_color": "#5D6E48",
+  "icons": [
+    {
+      "src": "../icon-192-v4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icon-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icon-maskable-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "../icon-monochrome-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "monochrome"
+    }
+  ]
+}
